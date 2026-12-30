@@ -1,0 +1,355 @@
+{
+ "url": "https://ferrumpipe.ru/pricing/",
+ "viewport": "mobile",
+ "vp": {
+  "width": 390,
+  "height": 844,
+  "isMobile": true,
+  "hasTouch": true,
+  "deviceScaleFactor": 2
+ },
+ "elapsed": 20141,
+ "gotoErr": "",
+ "pageHeight": 10030,
+ "afterLoad": {
+  "frames": 150,
+  "draws": 0,
+  "programs": 0
+ },
+ "dom": {
+  "title": "Прайс-лист — Ferrumpipe",
+  "lang": "",
+  "htmlClass": "mobile chrome",
+  "canvas": [],
+  "videos": 0,
+  "images": 8,
+  "iframes": [],
+  "scrollY": 9186,
+  "elements": 760,
+  "globals": [
+   "gsapVersions"
+  ],
+  "root": {
+   "nextData": false,
+   "nuxt": false,
+   "astroIsland": 0,
+   "reactRoot": false,
+   "framer": false,
+   "webflow": false,
+   "wix": false,
+   "svelte": false,
+   "vue": false
+  },
+  "generator": "",
+  "links": [
+   "https://ferrumpipe.ru/",
+   "https://ferrumpipe.ru/pricing/",
+   "https://ferrumpipe.ru/fencing/",
+   "https://ferrumpipe.ru/gates/",
+   "https://ferrumpipe.ru/security/",
+   "https://ferrumpipe.ru/fastenings/",
+   "https://ferrumpipe.ru/",
+   "https://ferrumpipe.ru/pricing/"
+  ]
+ },
+ "gl": {
+  "contexts": [],
+  "programs": 0,
+  "shaderCount": 0,
+  "draws": 0,
+  "frames": 170,
+  "dpfTail": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "textures": 0,
+  "fbos": 0,
+  "ext": [],
+  "canvas2d": 0
+ },
+ "perf": {
+  "nav": {
+   "dcl": 127,
+   "load": 186,
+   "transfer": 0
+  },
+  "res": [
+   {
+    "n": "https://ferrumpipe.ru/assets/css/main.css?v=1.2.1",
+    "it": "link",
+    "sz": 0,
+    "dec": 77076,
+    "st": 21,
+    "dur": 11
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/inner/pricing/1@mob.jpg",
+    "it": "img",
+    "sz": 55236,
+    "dec": 54936,
+    "st": 23,
+    "dur": 163
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/js/bundle.js?v=1.2.1",
+    "it": "script",
+    "sz": 0,
+    "dec": 342472,
+    "st": 23,
+    "dur": 11
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/sprites/svgsprites.svg#logo",
+    "it": "use",
+    "sz": 0,
+    "dec": 16311,
+    "st": 26,
+    "dur": 7
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/fonts/averta/AvertaCY-Semibold.woff2",
+    "it": "css",
+    "sz": 0,
+    "dec": 34696,
+    "st": 62,
+    "dur": 2
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/inner/pricing/2@1.5x.jpg",
+    "it": "img",
+    "sz": 171355,
+    "dec": 171055,
+    "st": 100,
+    "dur": 164
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/inner/pricing/6@2x.png",
+    "it": "img",
+    "sz": 5056,
+    "dec": 4756,
+    "st": 2951,
+    "dur": 157
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/inner/pricing/7@2x.png",
+    "it": "img",
+    "sz": 4796,
+    "dec": 4496,
+    "st": 2951,
+    "dur": 157
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/inner/pricing/8@2x.png",
+    "it": "img",
+    "sz": 9529,
+    "dec": 9229,
+    "st": 2951,
+    "dur": 160
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/inner/pricing/3@1.5x.jpg",
+    "it": "img",
+    "sz": 544861,
+    "dec": 544561,
+    "st": 2951,
+    "dur": 308
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/inner/pricing/4@1.5x.jpg",
+    "it": "img",
+    "sz": 414366,
+    "dec": 414066,
+    "st": 2952,
+    "dur": 267
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/inner/pricing/5@1.5x.jpg",
+    "it": "img",
+    "sz": 402706,
+    "dec": 402406,
+    "st": 2952,
+    "dur": 265
+   }
+  ]
+ },
+ "responses": [
+  {
+   "t": 21,
+   "status": 200,
+   "type": "document",
+   "method": "GET",
+   "len": 24817,
+   "ct": "text/html; charset=utf-8",
+   "url": "https://ferrumpipe.ru/pricing/"
+  },
+  {
+   "t": 48,
+   "status": 200,
+   "type": "stylesheet",
+   "method": "GET",
+   "len": 77076,
+   "ct": "text/css; charset=utf-8",
+   "url": "https://ferrumpipe.ru/assets/css/main.css?v=1.2.1"
+  },
+  {
+   "t": 50,
+   "status": 200,
+   "type": "other",
+   "method": "GET",
+   "len": 16311,
+   "ct": "image/svg+xml",
+   "url": "https://ferrumpipe.ru/assets/img/sprites/svgsprites.svg"
+  },
+  {
+   "t": 59,
+   "status": 200,
+   "type": "script",
+   "method": "GET",
+   "len": 342472,
+   "ct": "text/javascript; charset=utf-8",
+   "url": "https://ferrumpipe.ru/assets/js/bundle.js?v=1.2.1"
+  },
+  {
+   "t": 122,
+   "status": 200,
+   "type": "font",
+   "method": "GET",
+   "len": 34696,
+   "ct": "font/woff2",
+   "url": "https://ferrumpipe.ru/assets/fonts/averta/AvertaCY-Semibold.woff2"
+  },
+  {
+   "t": 204,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 54936,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/inner/pricing/1@mob.jpg"
+  },
+  {
+   "t": 275,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 171055,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/inner/pricing/2@1.5x.jpg"
+  },
+  {
+   "t": 3128,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 9229,
+   "ct": "image/png",
+   "url": "https://ferrumpipe.ru/assets/img/inner/pricing/8@2x.png"
+  },
+  {
+   "t": 3128,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 4496,
+   "ct": "image/png",
+   "url": "https://ferrumpipe.ru/assets/img/inner/pricing/7@2x.png"
+  },
+  {
+   "t": 3128,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 4756,
+   "ct": "image/png",
+   "url": "https://ferrumpipe.ru/assets/img/inner/pricing/6@2x.png"
+  },
+  {
+   "t": 3128,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 544561,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/inner/pricing/3@1.5x.jpg"
+  },
+  {
+   "t": 3130,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 414066,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/inner/pricing/4@1.5x.jpg"
+  },
+  {
+   "t": 3134,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 402406,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/inner/pricing/5@1.5x.jpg"
+  }
+ ],
+ "console": [
+  "info: WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "c2d": {},
+ "offscreen": 0,
+ "workers": [],
+ "sharedWorkers": [],
+ "serviceWorkers": [],
+ "serviceWorkerRegs": [],
+ "worklets": [],
+ "audio": {
+  "contexts": 0,
+  "nodes": {},
+  "connections": 0,
+  "sampleRate": 0
+ },
+ "wasm": [],
+ "gpu": {
+  "requested": false,
+  "adapter": null,
+  "device": null,
+  "error": "",
+  "wgsl": 0,
+  "renderPipelines": 0,
+  "computePipelines": 0,
+  "bindGroups": 0,
+  "bindGroupLayouts": 0,
+  "buffers": 0,
+  "bufferBytes": 0,
+  "textures": [],
+  "samplers": 0,
+  "renderPasses": 0,
+  "computePasses": 0,
+  "draws": 0,
+  "dispatches": 0,
+  "submits": 0,
+  "canvasFormats": []
+ },
+ "gpuProbe": "adapter available",
+ "cdpWorkers": [],
+ "shadowRoots": 0,
+ "customElements": [],
+ "iframes": []
+}

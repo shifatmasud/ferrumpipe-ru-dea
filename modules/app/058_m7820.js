@@ -1,0 +1,2 @@
+// bytes 166818-167075 of https://ferrumpipe.ru/assets/js/bundle.js?v=1.2.1
+(t,e,n){var i=n(5720),r=n(2127),o=n(4285)("IE_PROTO"),s=Object.prototype;t.exports=Object.getPrototypeOf||function(t){return t=r(t),i(t,o)?t[o]:"function"==typeof t.constructor&&t instanceof t.constructor?t.constructor.prototype:t instanceof Object?s:null}}

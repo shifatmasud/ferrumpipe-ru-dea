@@ -1,0 +1,2 @@
+// bytes 169122-169269 of https://ferrumpipe.ru/assets/js/bundle.js?v=1.2.1
+(t,e,n){var i=n(1994).f,r=n(5720),o=n(4443)("toStringTag");t.exports=function(t,e,n){t&&!r(t=n?t:t.prototype,o)&&i(t,o,{configurable:!0,value:e})}}

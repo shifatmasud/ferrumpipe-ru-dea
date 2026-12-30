@@ -1,0 +1,13 @@
+<svg width="29" height="29" viewBox="0 0 29 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="1" y="1" width="27" height="27" rx="7" fill="white" stroke="#204B45" stroke-width="2"/>
+<mask id="mask0" mask-type="alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="29" height="29">
+<rect x="1" y="1" width="27" height="27" rx="7" fill="white" stroke="#204B45" stroke-width="2"/>
+</mask>
+<g mask="url(#mask0)">
+<path opacity="0.3" d="M1 28.5L28.5 1" stroke="#204B45" stroke-width="2"/>
+<path opacity="0.3" d="M-3 24.5L24.5 -3" stroke="#204B45" stroke-width="2"/>
+<path opacity="0.3" d="M-7 20.5L20.5 -7" stroke="#204B45" stroke-width="2"/>
+<path opacity="0.3" d="M5 32.5L32.5 5" stroke="#204B45" stroke-width="2"/>
+<path opacity="0.3" d="M9 36.5L36.5 9" stroke="#204B45" stroke-width="2"/>
+</g>
+</svg>

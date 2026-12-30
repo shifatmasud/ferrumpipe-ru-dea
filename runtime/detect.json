@@ -1,0 +1,17 @@
+{
+ "signals": [
+  {
+   "kind": "library",
+   "name": "GSAP",
+   "why": "GreenSock markers"
+  }
+ ],
+ "bundler": "iife (esbuild/rollup/other)",
+ "shape": "single hoisted bundle",
+ "jsFiles": 1,
+ "firstPartyJs": 1,
+ "webgl": false,
+ "webgpu": false,
+ "wasm": false,
+ "generator": ""
+}

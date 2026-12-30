@@ -1,0 +1,2047 @@
+{
+ "origin": "https://ferrumpipe.ru",
+ "url": "https://ferrumpipe.ru/",
+ "collectedAt": "2026-12-30T09:07:35.064Z",
+ "pages": {
+  "https://ferrumpipe.ru/": {
+   "tag": "home",
+   "path": "source/pages/home.html",
+   "status": 200,
+   "headers": {
+    "accept-ranges": "bytes",
+    "alt-svc": "h3=\":443\"; ma=2592000",
+    "content-length": "19372",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Wed, 30 Dec 2026 09:07:36 GMT",
+    "etag": "\"dmgxkglw3itcey4\"",
+    "last-modified": "Thu, 29 Oct 2026 01:28:15 GMT",
+    "server": "Caddy",
+    "vary": "Accept-Encoding"
+   }
+  },
+  "https://ferrumpipe.ru/pricing/": {
+   "tag": "pricing",
+   "path": "source/pages/pricing.html",
+   "status": 200,
+   "headers": {
+    "accept-ranges": "bytes",
+    "content-length": "24817",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Wed, 30 Dec 2026 09:08:51 GMT",
+    "etag": "\"dmgxkglw3itcj5d\"",
+    "last-modified": "Thu, 29 Oct 2026 01:28:15 GMT",
+    "server": "Caddy",
+    "vary": "Accept-Encoding"
+   }
+  },
+  "https://ferrumpipe.ru/fencing/": {
+   "tag": "fencing",
+   "path": "source/pages/fencing.html",
+   "status": 200,
+   "headers": {
+    "accept-ranges": "bytes",
+    "content-length": "14472",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Wed, 30 Dec 2026 09:09:37 GMT",
+    "etag": "\"dmgxkglw3itcb60\"",
+    "last-modified": "Thu, 29 Oct 2026 01:28:15 GMT",
+    "server": "Caddy",
+    "vary": "Accept-Encoding"
+   }
+  },
+  "https://ferrumpipe.ru/gates/": {
+   "tag": "gates",
+   "path": "source/pages/gates.html",
+   "status": 200,
+   "headers": {
+    "accept-ranges": "bytes",
+    "content-length": "18087",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Wed, 30 Dec 2026 09:10:30 GMT",
+    "etag": "\"dmgxkglw3itcdyf\"",
+    "last-modified": "Thu, 29 Oct 2026 01:28:15 GMT",
+    "server": "Caddy",
+    "vary": "Accept-Encoding"
+   }
+  },
+  "https://ferrumpipe.ru/security/": {
+   "tag": "security",
+   "path": "source/pages/security.html",
+   "status": 200,
+   "headers": {
+    "accept-ranges": "bytes",
+    "content-length": "12670",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Wed, 30 Dec 2026 09:11:27 GMT",
+    "etag": "\"dmgxkglw3itc9ry\"",
+    "last-modified": "Thu, 29 Oct 2026 01:28:15 GMT",
+    "server": "Caddy",
+    "vary": "Accept-Encoding"
+   }
+  }
+ },
+ "files": {
+  "https://ferrumpipe.ru/assets/css/main.css?v=1.2.1": {
+   "path": "source/shipped/ferrumpipe.ru/assets/css/main__qpx1x4i.css",
+   "type": "stylesheet",
+   "ct": "text/css; charset=utf-8",
+   "bytes": 77076,
+   "sourcemapHeader": "",
+   "firstParty": true
+  },
+  "https://ferrumpipe.ru/assets/img/sprites/svgsprites.svg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/sprites/svgsprites.svg",
+   "type": "other",
+   "ct": "image/svg+xml",
+   "bytes": 16311,
+   "sourcemapHeader": "",
+   "firstParty": true
+  },
+  "https://ferrumpipe.ru/assets/img/catalog/3.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/catalog/3.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 13284,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/fonts/averta/AvertaCY-Semibold.woff2": {
+   "path": "source/shipped/ferrumpipe.ru/assets/fonts/averta/AvertaCY-Semibold.woff2",
+   "type": "font",
+   "ct": "font/woff2",
+   "bytes": 34696,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_mobile.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_mobile.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 65217,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/3.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/3.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 36710,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/catalog/2.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/catalog/2.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 97402,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/1.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/1.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 40567,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/7.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/7.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 48020,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/9.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/9.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 53780,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/video/production/1.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/video/production/1.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 96214,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/2.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/2.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 76992,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/8.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/8.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 69967,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/5.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/5.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 110037,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/catalog/1.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/catalog/1.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 203415,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/4.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/4.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 153782,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/catalog/4.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/catalog/4.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 237970,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/js/bundle.js?v=1.2.1": {
+   "path": "source/shipped/ferrumpipe.ru/assets/js/bundle__qpx1x4i.js",
+   "type": "script",
+   "ct": "text/javascript; charset=utf-8",
+   "bytes": 342472,
+   "sourcemapHeader": "",
+   "firstParty": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_1.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_1.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 123527,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_17.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_17.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 116631,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_21.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_21.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 114696,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_22.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_22.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 113844,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_19.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_19.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 116092,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_24.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_24.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 112439,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_27.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_27.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 112006,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_67.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_67.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 136660,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_69.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_69.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 139844,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_70.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_70.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 138445,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_71.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_71.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 139936,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_16.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_16.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 117070,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_18.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_18.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 116466,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_25.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_25.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 112464,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_26.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_26.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 112078,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_23.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_23.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 113333,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_30.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_30.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 111618,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_9.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_9.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 120459,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_35.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_35.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 113713,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_41.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_41.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 115393,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_40.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_40.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 115653,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_47.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_47.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 117620,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_44.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_44.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 116109,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_48.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_48.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 118720,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_5.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_5.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 122250,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_45.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_45.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 116591,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_43.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_43.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 115885,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_46.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_46.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 116987,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_52.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_52.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 122620,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_66.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_66.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 135881,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_51.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_51.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 121515,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_53.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_53.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 124088,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_54.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_54.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 125459,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_49.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_49.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 119477,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_50.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_50.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 120255,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_56.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_56.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 127884,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_57.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_57.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 129734,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_58.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_58.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 131220,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_10.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_10.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 119698,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_3.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_3.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 122852,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_59.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_59.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 129228,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_60.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_60.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 130373,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_55.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_55.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 127358,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_61.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_61.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 130866,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_62.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_62.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 132365,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_64.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_64.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 134198,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_63.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_63.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 133072,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_65.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_65.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 135174,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_11.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_11.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 119124,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_7.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_7.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 120980,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_2.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_2.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 123290,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_68.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_68.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 138903,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_72.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_72.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 139186,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_73.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_73.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 139431,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_74.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_74.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 142247,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_75.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_75.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 142517,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_76.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_76.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 143068,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_12.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_12.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 118941,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_8.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_8.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 120522,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_4.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_4.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 122559,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_13.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_13.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 118221,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_14.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_14.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 118205,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_15.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_15.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 117492,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_20.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_20.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 115031,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_28.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_28.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 111987,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_32.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_32.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 111664,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_33.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_33.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 112007,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_31.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_31.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 111670,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_29.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_29.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 111987,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_36.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_36.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 114279,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_37.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_37.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 114346,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_77.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_77.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 143592,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_38.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_38.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 113081,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_39.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_39.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 113219,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_34.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_34.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 112743,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_96.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_96.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 160556,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_97.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_97.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 160372,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_81.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_81.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 151218,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_82.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_82.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 152856,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_80.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_80.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 149420,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_83.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_83.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 154905,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_84.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_84.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 158715,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_85.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_85.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 160246,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_78.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_78.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 144935,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_79.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_79.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 146481,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_98.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_98.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 161030,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_87.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_87.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 159070,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_86.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_86.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 159046,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_88.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_88.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 159712,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_89.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_89.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 159105,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_90.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_90.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 159906,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_91.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_91.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 159675,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_93.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_93.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 160151,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_94.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_94.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 159978,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_95.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_95.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 160288,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_92.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_92.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 159943,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_6.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_6.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 121540,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_42.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_42.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 115661,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_99.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_99.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 160423,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/hero/hero_100.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_100.jpg",
+   "type": "xhr",
+   "ct": "image/jpeg",
+   "bytes": 160434,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/": {
+   "path": "source/shipped/ferrumpipe.ru/index.html",
+   "type": "fetch",
+   "ct": "text/html; charset=utf-8",
+   "bytes": 19372,
+   "sourcemapHeader": "",
+   "firstParty": true
+  },
+  "https://ferrumpipe.ru/assets/img/catalog/3-mobile.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/catalog/3-mobile.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 18628,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/3@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/3@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 90240,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/catalog/2-mobile.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/catalog/2-mobile.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 97402,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/1@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/1@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 107204,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/catalog/4-mobile.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/catalog/4-mobile.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 157837,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/catalog/1-mobile.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/catalog/1-mobile.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 171846,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/9@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/9@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 173974,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/2@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/2@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 225582,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/4@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/4@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 248451,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/8@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/8@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 137844,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/5@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/5@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 149005,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/7@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/7@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 167765,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/advantages/advantages_mobile.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/advantages/advantages_mobile.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 46506,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/colors/color_green_mobile.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/colors/color_green_mobile.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 48078,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/colors/color_black_mobile.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/colors/color_black_mobile.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 40403,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/colors/color_blue_mobile.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/colors/color_blue_mobile.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 51970,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/colors/color_gold_mobile.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/colors/color_gold_mobile.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 42068,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/delivery/auto.svg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/delivery/auto.svg",
+   "type": "image",
+   "ct": "image/svg+xml",
+   "bytes": 7384,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/delivery/railway.svg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/delivery/railway.svg",
+   "type": "image",
+   "ct": "image/svg+xml",
+   "bytes": 7364,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/delivery/address.svg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/delivery/address.svg",
+   "type": "image",
+   "ct": "image/svg+xml",
+   "bytes": 5449,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/fence/fence_mobile.png": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/fence/fence_mobile.png",
+   "type": "image",
+   "ct": "image/png",
+   "bytes": 159737,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/pricing/1.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/1.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 73747,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/pricing/2.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/2.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 79676,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/pricing/7.png": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/7.png",
+   "type": "image",
+   "ct": "image/png",
+   "bytes": 1872,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/pricing/8.png": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/8.png",
+   "type": "image",
+   "ct": "image/png",
+   "bytes": 4074,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/pricing/6.png": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/6.png",
+   "type": "image",
+   "ct": "image/png",
+   "bytes": 4056,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/pricing/4.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/4.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 214579,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/pricing/5.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/5.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 206856,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/pricing/3.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/3.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 339536,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/pricing/": {
+   "path": "source/shipped/ferrumpipe.ru/pricing/index.html",
+   "type": "fetch",
+   "ct": "text/html; charset=utf-8",
+   "bytes": 24817,
+   "sourcemapHeader": "",
+   "firstParty": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/pricing/1@mob.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/1@mob.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 54936,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/pricing/2@1.5x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/2@1.5x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 171055,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/pricing/7@2x.png": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/7@2x.png",
+   "type": "image",
+   "ct": "image/png",
+   "bytes": 4496,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/pricing/6@2x.png": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/6@2x.png",
+   "type": "image",
+   "ct": "image/png",
+   "bytes": 4756,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/pricing/8@2x.png": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/8@2x.png",
+   "type": "image",
+   "ct": "image/png",
+   "bytes": 9229,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/pricing/5@1.5x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/5@1.5x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 402406,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/pricing/4@1.5x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/4@1.5x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 414066,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/pricing/3@1.5x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/3@1.5x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 544561,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/icons/info-size.svg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/info-size.svg",
+   "type": "image",
+   "ct": "image/svg+xml",
+   "bytes": 494,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/icons/info-height.svg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/info-height.svg",
+   "type": "image",
+   "ct": "image/svg+xml",
+   "bytes": 676,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/10.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/10.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 73118,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/12.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/12.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 24707,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/11.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/11.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 40985,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/14.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/14.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 47364,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/13.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/13.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 29594,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/fencing/1.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/fencing/1.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 328936,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/icons/why-metal.svg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/why-metal.svg",
+   "type": "image",
+   "ct": "image/svg+xml",
+   "bytes": 821,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/icons/why-auto.svg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/why-auto.svg",
+   "type": "image",
+   "ct": "image/svg+xml",
+   "bytes": 497,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/icons/why-various.svg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/why-various.svg",
+   "type": "image",
+   "ct": "image/svg+xml",
+   "bytes": 550,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/fencing/3.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/fencing/3.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 96790,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/fencing/4.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/fencing/4.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 123025,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/icons/why-sertificate.svg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/why-sertificate.svg",
+   "type": "image",
+   "ct": "image/svg+xml",
+   "bytes": 1250,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/icons/why-percent.svg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/why-percent.svg",
+   "type": "image",
+   "ct": "image/svg+xml",
+   "bytes": 530,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/icons/why-diamond.svg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/why-diamond.svg",
+   "type": "image",
+   "ct": "image/svg+xml",
+   "bytes": 1150,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/fencing/2.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/fencing/2.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 14094,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/fencing/": {
+   "path": "source/shipped/ferrumpipe.ru/fencing/index.html",
+   "type": "fetch",
+   "ct": "text/html; charset=utf-8",
+   "bytes": 14472,
+   "sourcemapHeader": "",
+   "firstParty": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/fencing/2@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/fencing/2@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 26630,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/13@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/13@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 89642,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/12@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/12@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 92972,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/11@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/11@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 113425,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/fencing/1-mobile.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/fencing/1-mobile.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 118481,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/14@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/14@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 147810,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/fencing/3@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/fencing/3@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 191012,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/fencing/4@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/fencing/4@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 185907,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/use/10@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/10@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 191314,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/icons/info-width.svg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/info-width.svg",
+   "type": "image",
+   "ct": "image/svg+xml",
+   "bytes": 642,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/icons/info-coating.svg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/info-coating.svg",
+   "type": "image",
+   "ct": "image/svg+xml",
+   "bytes": 370,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/icons/info-electric.svg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/info-electric.svg",
+   "type": "image",
+   "ct": "image/svg+xml",
+   "bytes": 1161,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/icons/info-fill.svg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/info-fill.svg",
+   "type": "image",
+   "ct": "image/svg+xml",
+   "bytes": 810,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/gates/1.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/gates/1.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 307651,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/gates/3.jpg?2": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/gates/3__q1jn.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 206856,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/gates/2.jpg?2": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/gates/2__q1jn.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 214579,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/gates/4.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/gates/4.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 197236,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/gates/": {
+   "path": "source/shipped/ferrumpipe.ru/gates/index.html",
+   "type": "fetch",
+   "ct": "text/html; charset=utf-8",
+   "bytes": 18087,
+   "sourcemapHeader": "",
+   "firstParty": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/gates/1-mobile.png": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/gates/1-mobile.png",
+   "type": "image",
+   "ct": "image/png",
+   "bytes": 184338,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/gates/4@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/gates/4@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 359233,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/gates/3@1.5x.jpg?2": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/gates/3@1.5x__q1jn.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 402406,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/gates/2@1.5x.jpg?2": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/gates/2@1.5x__q1jn.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 414066,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/security/1.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/security/1.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 237970,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/security/4.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/security/4.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 107056,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/security/2.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/security/2.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 173768,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/security/3.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/security/3.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 124423,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/security/": {
+   "path": "source/shipped/ferrumpipe.ru/security/index.html",
+   "type": "fetch",
+   "ct": "text/html; charset=utf-8",
+   "bytes": 12670,
+   "sourcemapHeader": "",
+   "firstParty": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/security/1-mobile.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/security/1-mobile.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 129759,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/security/4@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/security/4@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 173941,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/security/3@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/security/3@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 291429,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/assets/img/inner/security/2@2x.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/security/2@2x.jpg",
+   "type": "image",
+   "ct": "image/jpeg",
+   "bytes": 310835,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true
+  },
+  "https://ferrumpipe.ru/apple-touch-icon.png": {
+   "path": "source/shipped/ferrumpipe.ru/apple-touch-icon.png",
+   "type": "asset",
+   "ct": "image/png",
+   "bytes": 1127,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ferrumpipe.ru/favicon-16x16.png": {
+   "path": "source/shipped/ferrumpipe.ru/favicon-16x16.png",
+   "type": "asset",
+   "ct": "image/png",
+   "bytes": 631,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ferrumpipe.ru/favicon-32x32.png": {
+   "path": "source/shipped/ferrumpipe.ru/favicon-32x32.png",
+   "type": "asset",
+   "ct": "image/png",
+   "bytes": 760,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ferrumpipe.ru/assets/video/production/1.mp4": {
+   "path": "source/shipped/ferrumpipe.ru/assets/video/production/1.mp4",
+   "type": "media",
+   "ct": "video/mp4",
+   "bytes": 1521192,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "range"
+  },
+  "https://ferrumpipe.ru/safari-pinned-tab.svg": {
+   "path": "source/shipped/ferrumpipe.ru/safari-pinned-tab.svg",
+   "type": "asset",
+   "ct": "image/svg+xml",
+   "bytes": 1260,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ferrumpipe.ru/assets/img/colors/color_black.png": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/colors/color_black.png",
+   "type": "asset",
+   "ct": "image/png",
+   "bytes": 181325,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ferrumpipe.ru/assets/img/colors/colors_65.jpg": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/colors/colors_65.jpg",
+   "type": "asset",
+   "ct": "image/jpeg",
+   "bytes": 134916,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ferrumpipe.ru/assets/img/colors/color_blue.png": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/colors/color_blue.png",
+   "type": "asset",
+   "ct": "image/png",
+   "bytes": 171804,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ferrumpipe.ru/assets/img/colors/color_gold.png": {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/colors/color_gold.png",
+   "type": "asset",
+   "ct": "image/png",
+   "bytes": 171928,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ferrumpipe.ru/assets/fonts/averta/AvertaCY-Semibold.woff": {
+   "path": "source/shipped/ferrumpipe.ru/assets/fonts/averta/AvertaCY-Semibold.woff",
+   "type": "asset",
+   "ct": "font/woff",
+   "bytes": 35604,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  },
+  "https://ferrumpipe.ru/assets/fonts/averta/AvertaCY-Semibold.ttf": {
+   "path": "source/shipped/ferrumpipe.ru/assets/fonts/averta/AvertaCY-Semibold.ttf",
+   "type": "asset",
+   "ct": "font/ttf",
+   "bytes": 304548,
+   "sourcemapHeader": "",
+   "firstParty": true,
+   "asset": true,
+   "via": "scan"
+  }
+ },
+ "skipped": [],
+ "thirdParty": [],
+ "blocked": [],
+ "pending": [],
+ "linksSeen": 5,
+ "pendingNext": []
+}

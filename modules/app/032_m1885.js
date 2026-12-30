@@ -1,0 +1,2 @@
+// bytes 161231-161669 of https://ferrumpipe.ru/assets/js/bundle.js?v=1.2.1
+(t,e,n){var i=n(3985),r=n(9773),o=n(6993),s=n(9617),a=n(7304),l=n(8711),c={},u={},h=t.exports=function(t,e,n,h,p){var f,d,g,m,v=p?function(){return t}:l(t),y=i(n,h,e?2:1),w=0;if("function"!=typeof v)throw TypeError(t+" is not iterable!");if(o(v)){for(f=a(t.length);f>w;w++)if((m=e?y(s(d=t[w])[0],d[1]):y(t[w]))===c||m===u)return m}else for(g=v.call(t);!(d=g.next()).done;)if((m=r(g,y,d.value,e))===c||m===u)return m};h.BREAK=c,h.RETURN=u}

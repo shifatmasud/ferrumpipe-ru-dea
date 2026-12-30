@@ -1,0 +1,2 @@
+// bytes 155672-155995 of https://ferrumpipe.ru/assets/js/bundle.js?v=1.2.1
+(t,e,n){var i=n(6440),r=n(4443)("toStringTag"),o="Arguments"==i(function(){return arguments}());t.exports=function(t){var e,n,s;return void 0===t?"Undefined":null===t?"Null":"string"==typeof(n=function(t,e){try{return t[e]}catch(t){}}(e=Object(t),r))?n:o?i(e):"Object"==(s=i(e))&&"function"==typeof e.callee?"Arguments":s}}

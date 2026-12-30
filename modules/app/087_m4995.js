@@ -1,0 +1,2 @@
+// bytes 172521-172691 of https://ferrumpipe.ru/assets/js/bundle.js?v=1.2.1
+(t,e,n){"use strict";var i=n(3149),r={};r[n(4443)("toStringTag")]="z",r+""!="[object z]"&&n(280)(Object.prototype,"toString",function(){return"[object "+i(this)+"]"},!0)}

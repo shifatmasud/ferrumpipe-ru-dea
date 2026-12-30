@@ -1,0 +1,291 @@
+{
+ "surface.color.white": {
+  "desktop": "#ffffff",
+  "mobile": "#ffffff"
+ },
+ "surface.color.gray-100": {
+  "desktop": "#e7f6ef",
+  "mobile": "#e7f6ef"
+ },
+ "surface.color.yellow-100": {
+  "desktop": "#fbecb8"
+ },
+ "surface.color.white-2": {
+  "desktop": "#fcfbf6",
+  "mobile": "#fcfbf6"
+ },
+ "surface.color.gray-100-2": {
+  "desktop": "#eff1fe",
+  "mobile": "#eff1fe"
+ },
+ "surface.color.black": {
+  "desktop": "#000000"
+ },
+ "surface.color.teal-100": {
+  "desktop": "#b3f1ff"
+ },
+ "surface.color.orange-500-a20": {
+  "desktop": "#e95e2a33"
+ },
+ "surface.color.teal-800": {
+  "desktop": "#204b45",
+  "mobile": "#204b45"
+ },
+ "surface.color.gray-800": {
+  "desktop": "#333333"
+ },
+ "text.color.teal-800": {
+  "desktop": "#204b45",
+  "mobile": "#204b45"
+ },
+ "text.color.teal-800-a40": {
+  "desktop": "#204b4566",
+  "mobile": "#204b4566"
+ },
+ "text.color.orange-500": {
+  "desktop": "#e95e2a",
+  "mobile": "#e95e2a"
+ },
+ "text.color.gray-300": {
+  "desktop": "#a6b7b5",
+  "mobile": "#a6b7b5"
+ },
+ "text.color.gray-200": {
+  "desktop": "#bcc9c7",
+  "mobile": "#bcc9c7"
+ },
+ "text.color.white": {
+  "desktop": "#ffffff"
+ },
+ "border.color.gray-200": {
+  "desktop": "#bcc9c7",
+  "mobile": "#bcc9c7"
+ },
+ "type.family.primary": {
+  "desktop": "\"Averta CY\", sans-serif",
+  "mobile": "\"Averta CY\", sans-serif"
+ },
+ "type.size.base": {
+  "desktop": "20px",
+  "mobile": "16px"
+ },
+ "type.size.sm": {
+  "desktop": "19px",
+  "mobile": "12px"
+ },
+ "type.size.xs": {
+  "desktop": "18px"
+ },
+ "type.size.2xs": {
+  "desktop": "16px"
+ },
+ "type.size.lg": {
+  "desktop": "21px",
+  "mobile": "18px"
+ },
+ "type.size.xl": {
+  "desktop": "24px",
+  "mobile": "24px"
+ },
+ "type.size.2xl": {
+  "desktop": "26px",
+  "mobile": "26px"
+ },
+ "type.size.3xl": {
+  "desktop": "28px",
+  "mobile": "30px"
+ },
+ "type.size.4xl": {
+  "desktop": "34px"
+ },
+ "type.size.5xl": {
+  "desktop": "38px"
+ },
+ "type.size.6xl": {
+  "desktop": "40px"
+ },
+ "type.size.7xl": {
+  "desktop": "50px"
+ },
+ "type.size.8xl": {
+  "desktop": "60px"
+ },
+ "type.size.9xl": {
+  "desktop": "70px"
+ },
+ "type.weight.semibold": {
+  "desktop": "600",
+  "mobile": "600"
+ },
+ "type.weight.bold": {
+  "desktop": "700",
+  "mobile": "700"
+ },
+ "type.weight.black": {
+  "desktop": "900",
+  "mobile": "900"
+ },
+ "type.leading.tight": {
+  "desktop": "1",
+  "mobile": "1"
+ },
+ "type.leading.snug": {
+  "desktop": "1.2",
+  "mobile": "1.25"
+ },
+ "type.leading.normal": {
+  "desktop": "1.3",
+  "mobile": "1.3"
+ },
+ "type.leading.relaxed": {
+  "desktop": "1.4",
+  "mobile": "1.4"
+ },
+ "type.leading.loose": {
+  "desktop": "1.5",
+  "mobile": "1.5"
+ },
+ "type.tracking.tight-1": {
+  "desktop": "-0.05em",
+  "mobile": "-0.05em"
+ },
+ "type.tracking.tight-2": {
+  "desktop": "-0.03em",
+  "mobile": "-0.03em"
+ },
+ "type.tracking.tight-3": {
+  "desktop": "-0.02em",
+  "mobile": "-0.02em"
+ },
+ "type.tracking.tight-4": {
+  "desktop": "-0.01em",
+  "mobile": "-0.01em"
+ },
+ "space.1": {
+  "desktop": "6px",
+  "mobile": "6px"
+ },
+ "space.2": {
+  "desktop": "14px",
+  "mobile": "9px"
+ },
+ "space.3": {
+  "desktop": "18px",
+  "mobile": "10px"
+ },
+ "space.4": {
+  "desktop": "19px",
+  "mobile": "18px"
+ },
+ "space.5": {
+  "desktop": "20px",
+  "mobile": "19px"
+ },
+ "space.6": {
+  "desktop": "30px",
+  "mobile": "20px"
+ },
+ "space.7": {
+  "desktop": "34px",
+  "mobile": "30px"
+ },
+ "space.8": {
+  "desktop": "50px",
+  "mobile": "35px"
+ },
+ "space.9": {
+  "desktop": "60px",
+  "mobile": "40px"
+ },
+ "space.10": {
+  "desktop": "90px",
+  "mobile": "50px"
+ },
+ "space.11": {
+  "desktop": "100px",
+  "mobile": "52px"
+ },
+ "space.12": {
+  "desktop": "120px",
+  "mobile": "60px"
+ },
+ "space.13": {
+  "desktop": "140px",
+  "mobile": "70px"
+ },
+ "space.14": {
+  "desktop": "180px",
+  "mobile": "120px"
+ },
+ "radius.xs": {
+  "desktop": "7px",
+  "mobile": "7px"
+ },
+ "radius.sm": {
+  "desktop": "50px",
+  "mobile": "50px"
+ },
+ "effect.shadow.1": {
+  "desktop": "rgba(233, 94, 42, 0.1) 0px 0px 0px 2px inset"
+ },
+ "timing.duration.instant": {
+  "desktop": "0.2s",
+  "mobile": "0.2s"
+ },
+ "timing.duration.fast": {
+  "desktop": "0.3s",
+  "mobile": "0.3s"
+ },
+ "timing.duration.base": {
+  "desktop": "0.4s",
+  "mobile": "0.4s"
+ },
+ "timing.duration.slow": {
+  "desktop": "0.6s",
+  "mobile": "0.6s"
+ },
+ "timing.duration.slower": {
+  "desktop": "0.9s",
+  "mobile": "0.9s"
+ },
+ "timing.ease.1": {
+  "desktop": "cubic-bezier(0.19, 1, 0.22, 1)",
+  "mobile": "cubic-bezier(0.19, 1, 0.22, 1)"
+ },
+ "timing.ease.2": {
+  "desktop": "cubic-bezier(0.16, 1, 0.3, 1)",
+  "mobile": "cubic-bezier(0.16, 1, 0.3, 1)"
+ },
+ "timing.ease.3": {
+  "desktop": "ease-out"
+ },
+ "opacity.20": {
+  "desktop": "0.2",
+  "mobile": "0.2"
+ },
+ "height.xs": {
+  "desktop": "24px",
+  "mobile": "21px"
+ },
+ "height.sm": {
+  "desktop": "25px",
+  "mobile": "24px"
+ },
+ "height.md": {
+  "desktop": "27px",
+  "mobile": "34px"
+ },
+ "height.lg": {
+  "desktop": "50px",
+  "mobile": "40px"
+ },
+ "height.xl": {
+  "desktop": "52px"
+ },
+ "height.2xl": {
+  "desktop": "54px"
+ },
+ "opacity.50": {
+  "mobile": "0.5"
+ }
+}

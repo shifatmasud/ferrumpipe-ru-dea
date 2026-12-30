@@ -1,0 +1,2127 @@
+{
+ "schema": "dea.manifest/v1",
+ "dea": {
+  "version": "0.1.0",
+  "commit": "7d7b015"
+ },
+ "site": {
+  "url": "https://ferrumpipe.ru/",
+  "slug": "ferrumpipe-ru",
+  "title": "Металлические ограждения — Ferrumpipe",
+  "pages": [
+   "https://ferrumpipe.ru/",
+   "https://ferrumpipe.ru/pricing/",
+   "https://ferrumpipe.ru/fencing/",
+   "https://ferrumpipe.ru/gates/",
+   "https://ferrumpipe.ru/security/"
+  ]
+ },
+ "decodedAt": "2026-12-30T09:12:28.588Z",
+ "source": "live",
+ "status": "done",
+ "stack": {
+  "frameworks": [
+   "GSAP"
+  ],
+  "bundler": "iife (esbuild/rollup/other)",
+  "shape": "single hoisted bundle",
+  "webgl": false,
+  "webgpu": false,
+  "wasm": false
+ },
+ "stages": [
+  {
+   "stage": "collect",
+   "status": "done"
+  },
+  {
+   "stage": "assets",
+   "status": "done"
+  },
+  {
+   "stage": "sourcemaps",
+   "status": "skipped",
+   "reason": "no public source maps"
+  },
+  {
+   "stage": "detect",
+   "status": "done"
+  },
+  {
+   "stage": "split",
+   "status": "done"
+  },
+  {
+   "stage": "tokens",
+   "status": "done"
+  },
+  {
+   "stage": "webgpu",
+   "status": "skipped",
+   "reason": "no WebGPU use found"
+  },
+  {
+   "stage": "wasm",
+   "status": "skipped",
+   "reason": "no WebAssembly found"
+  },
+  {
+   "stage": "workers",
+   "status": "skipped",
+   "reason": "no workers, service workers or worklets"
+  },
+  {
+   "stage": "audio",
+   "status": "skipped",
+   "reason": "no Web Audio contexts created"
+  },
+  {
+   "stage": "canvas",
+   "status": "skipped",
+   "reason": "no Canvas 2D drawing or OffscreenCanvas"
+  },
+  {
+   "stage": "dom",
+   "status": "skipped",
+   "reason": "no web components, shadow DOM or iframes"
+  },
+  {
+   "stage": "site",
+   "status": "done",
+   "reason": "dist/: 5 page(s), 222 files, 28.0 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext."
+  },
+  {
+   "stage": "report",
+   "status": "done"
+  },
+  {
+   "stage": "publish",
+   "status": "done"
+  }
+ ],
+ "counts": {
+  "pages": 5,
+  "shippedFiles": 217,
+  "shippedBytes": 27909170,
+  "modules": 100,
+  "appModules": 99,
+  "vendorModules": 1,
+  "classes": 1,
+  "glslStatic": 0,
+  "wgslStatic": 0,
+  "runtimeGlsl": 0,
+  "runtimeWgsl": 0,
+  "tokens": 77,
+  "originalFromMaps": 0
+ },
+ "entry": {
+  "1_manifest": "manifest.json",
+  "2_report": "report.json",
+  "3_module_map": "modules/index.json",
+  "4_graph": "modules/graph.json",
+  "5_tokens": "tokens/tokens.json",
+  "7_raw": "source/manifest.json"
+ },
+ "files": [
+  {
+   "path": ".gitignore",
+   "bytes": 20,
+   "purpose": "Ignores dist/ and node_modules/."
+  },
+  {
+   "path": "AGENTS.md",
+   "bytes": 2286,
+   "purpose": "How to read this repo."
+  },
+  {
+   "path": "dea.run.json",
+   "bytes": 2578,
+   "purpose": "Raw stage results of the last run."
+  },
+  {
+   "path": "manifest.json",
+   "bytes": 2469,
+   "purpose": "Agent manifest (schema dea.manifest/v1). Read first."
+  },
+  {
+   "path": "modules/_analysis/toplevel.tsv",
+   "bytes": 207,
+   "purpose": "Top-level declarations with byte offsets."
+  },
+  {
+   "path": "modules/_pretty/bundle.pretty.part1.js",
+   "bytes": 262123,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/_pretty/bundle.pretty.part2.js",
+   "bytes": 262126,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/_pretty/bundle.pretty.part3.js",
+   "bytes": 164731,
+   "purpose": "Whole shipped file, prettified (split at the size cap)."
+  },
+  {
+   "path": "modules/app/000_m2454.js",
+   "bytes": 22135,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/001_m4692.js",
+   "bytes": 87933,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/002_m8764.js",
+   "bytes": 43868,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/003_m6574.js",
+   "bytes": 119,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/004_m8784.js",
+   "bytes": 152,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/005_m1043.js",
+   "bytes": 114,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/006_m9098.js",
+   "bytes": 150,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/007_m6183.js",
+   "bytes": 140,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/008_m248.js",
+   "bytes": 177,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/009_m8331.js",
+   "bytes": 193,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/010_m1817.js",
+   "bytes": 204,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/011_m9617.js",
+   "bytes": 179,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/012_m7681.js",
+   "bytes": 160,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/013_m4231.js",
+   "bytes": 320,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/014_m3270.js",
+   "bytes": 506,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/015_m4187.js",
+   "bytes": 302,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/016_m1563.js",
+   "bytes": 143,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/017_m3149.js",
+   "bytes": 399,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/018_m6440.js",
+   "bytes": 150,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/019_m7312.js",
+   "bytes": 1513,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/020_m7861.js",
+   "bytes": 222,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/021_m1235.js",
+   "bytes": 1066,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/022_m5178.js",
+   "bytes": 1161,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/023_m5937.js",
+   "bytes": 145,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/024_m7578.js",
+   "bytes": 178,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/025_m3985.js",
+   "bytes": 359,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/026_m4709.js",
+   "bytes": 167,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/027_m8210.js",
+   "bytes": 185,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/028_m7889.js",
+   "bytes": 198,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/029_m2257.js",
+   "bytes": 197,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/030_m2744.js",
+   "bytes": 546,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/031_m6381.js",
+   "bytes": 138,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/032_m1885.js",
+   "bytes": 514,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/033_m1626.js",
+   "bytes": 149,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/034_m2929.js",
+   "bytes": 252,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/035_m5720.js",
+   "bytes": 148,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/036_m8294.js",
+   "bytes": 199,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/037_m5327.js",
+   "bytes": 138,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/038_m5483.js",
+   "bytes": 207,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/039_m529.js",
+   "bytes": 244,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/040_m8944.js",
+   "bytes": 207,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/041_m6993.js",
+   "bytes": 203,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/042_m3830.js",
+   "bytes": 156,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/043_m4620.js",
+   "bytes": 158,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/044_m9773.js",
+   "bytes": 219,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/045_m8349.js",
+   "bytes": 268,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/046_m3530.js",
+   "bytes": 940,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/047_m7602.js",
+   "bytes": 367,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/048_m8603.js",
+   "bytes": 130,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/049_m395.js",
+   "bytes": 93,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/050_m7.js",
+   "bytes": 93,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/051_m4279.js",
+   "bytes": 629,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/052_m8659.js",
+   "bytes": 561,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/053_m6598.js",
+   "bytes": 548,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/054_m1994.js",
+   "bytes": 352,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/055_m7465.js",
+   "bytes": 247,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/056_m9156.js",
+   "bytes": 301,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/057_m7233.js",
+   "bytes": 115,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/058_m7820.js",
+   "bytes": 333,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/059_m9258.js",
+   "bytes": 288,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/060_m7046.js",
+   "bytes": 158,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/061_m5206.js",
+   "bytes": 110,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/062_m4013.js",
+   "bytes": 175,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/063_m7826.js",
+   "bytes": 162,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/064_m280.js",
+   "bytes": 526,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/065_m5302.js",
+   "bytes": 376,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/066_m6719.js",
+   "bytes": 244,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/067_m4175.js",
+   "bytes": 460,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/068_m5023.js",
+   "bytes": 254,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/069_m4937.js",
+   "bytes": 223,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/070_m4285.js",
+   "bytes": 163,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/072_m4405.js",
+   "bytes": 366,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/073_m2500.js",
+   "bytes": 178,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/074_m2728.js",
+   "bytes": 166,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/075_m6894.js",
+   "bytes": 146,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/076_m7304.js",
+   "bytes": 170,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/077_m2127.js",
+   "bytes": 141,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/078_m8983.js",
+   "bytes": 400,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/079_m126.js",
+   "bytes": 193,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/080_m8157.js",
+   "bytes": 209,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/081_m4443.js",
+   "bytes": 237,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/082_m8711.js",
+   "bytes": 227,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/083_m4634.js",
+   "bytes": 617,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/084_m3392.js",
+   "bytes": 420,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/085_m9697.js",
+   "bytes": 359,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/086_m6701.js",
+   "bytes": 135,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/087_m4995.js",
+   "bytes": 246,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/088_m2311.js",
+   "bytes": 295,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/089_m9380.js",
+   "bytes": 308,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/090_m5260.js",
+   "bytes": 818,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/091_m4350.js",
+   "bytes": 99,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/092_m8903.js",
+   "bytes": 99,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/093_m1234.js",
+   "bytes": 139,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/094_m2472.js",
+   "bytes": 99,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/095_m61.js",
+   "bytes": 99,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/096_m6256.js",
+   "bytes": 139,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/097_m7011.js",
+   "bytes": 103,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/098_m9454.js",
+   "bytes": 103,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/app/099_m8543.js",
+   "bytes": 891,
+   "purpose": "App module (prettified)."
+  },
+  {
+   "path": "modules/class_inventory.md",
+   "bytes": 205,
+   "purpose": "Every class with fields and methods."
+  },
+  {
+   "path": "modules/graph.json",
+   "bytes": 18439,
+   "purpose": "Module graph: entry points, imports, exports, shader owners."
+  },
+  {
+   "path": "modules/index.json",
+   "bytes": 23424,
+   "purpose": "One line per module: purpose, size, files."
+  },
+  {
+   "path": "modules/INDEX.tsv",
+   "bytes": 7911,
+   "purpose": "Module index (TSV)."
+  },
+  {
+   "path": "modules/split.json",
+   "bytes": 164,
+   "purpose": "Split stats."
+  },
+  {
+   "path": "modules/vendor/071_lib_core-js__m2963.js",
+   "bytes": 329,
+   "purpose": "Third-party module (prettified)."
+  },
+  {
+   "path": "package.json",
+   "bytes": 409,
+   "purpose": "Static site project: npm run dev / build / preview."
+  },
+  {
+   "path": "README.md",
+   "bytes": 1119,
+   "purpose": "Privacy note and Deploy steps."
+  },
+  {
+   "path": "report.json",
+   "bytes": 3394,
+   "purpose": "Machine-readable report: stages, stack, runtime, counts."
+  },
+  {
+   "path": "report.md",
+   "bytes": 4433,
+   "purpose": "Human report."
+  },
+  {
+   "path": "runtime/detect.json",
+   "bytes": 281,
+   "purpose": "Framework / bundler detection."
+  },
+  {
+   "path": "runtime/fencing/desktop/*.png",
+   "bytes": 0,
+   "purpose": "5 screenshots"
+  },
+  {
+   "path": "runtime/fencing/desktop/dom_outline.txt",
+   "bytes": 7567,
+   "purpose": "DOM outline."
+  },
+  {
+   "path": "runtime/fencing/desktop/rendered.html",
+   "bytes": 18751,
+   "purpose": "Rendered DOM after scripts."
+  },
+  {
+   "path": "runtime/fencing/desktop/report.json",
+   "bytes": 10457,
+   "purpose": "Runtime report for one page and viewport."
+  },
+  {
+   "path": "runtime/fencing/desktop/styles.json",
+   "bytes": 183364,
+   "purpose": "Computed style sample."
+  },
+  {
+   "path": "runtime/fencing/desktop/tech.json",
+   "bytes": 724,
+   "purpose": "Workers, wasm, WebGPU, audio, canvas use on this page."
+  },
+  {
+   "path": "runtime/fencing/mobile/*.png",
+   "bytes": 0,
+   "purpose": "5 screenshots"
+  },
+  {
+   "path": "runtime/fencing/mobile/dom_outline.txt",
+   "bytes": 7157,
+   "purpose": "DOM outline."
+  },
+  {
+   "path": "runtime/fencing/mobile/rendered.html",
+   "bytes": 15186,
+   "purpose": "Rendered DOM after scripts."
+  },
+  {
+   "path": "runtime/fencing/mobile/report.json",
+   "bytes": 10244,
+   "purpose": "Runtime report for one page and viewport."
+  },
+  {
+   "path": "runtime/fencing/mobile/styles.json",
+   "bytes": 170616,
+   "purpose": "Computed style sample."
+  },
+  {
+   "path": "runtime/fencing/mobile/tech.json",
+   "bytes": 724,
+   "purpose": "Workers, wasm, WebGPU, audio, canvas use on this page."
+  },
+  {
+   "path": "runtime/gates/desktop/*.png",
+   "bytes": 0,
+   "purpose": "5 screenshots"
+  },
+  {
+   "path": "runtime/gates/desktop/dom_outline.txt",
+   "bytes": 10698,
+   "purpose": "DOM outline."
+  },
+  {
+   "path": "runtime/gates/desktop/rendered.html",
+   "bytes": 24650,
+   "purpose": "Rendered DOM after scripts."
+  },
+  {
+   "path": "runtime/gates/desktop/report.json",
+   "bytes": 9204,
+   "purpose": "Runtime report for one page and viewport."
+  },
+  {
+   "path": "runtime/gates/desktop/styles.json",
+   "bytes": 245427,
+   "purpose": "Computed style sample."
+  },
+  {
+   "path": "runtime/gates/desktop/tech.json",
+   "bytes": 724,
+   "purpose": "Workers, wasm, WebGPU, audio, canvas use on this page."
+  },
+  {
+   "path": "runtime/gates/mobile/*.png",
+   "bytes": 0,
+   "purpose": "5 screenshots"
+  },
+  {
+   "path": "runtime/gates/mobile/dom_outline.txt",
+   "bytes": 10160,
+   "purpose": "DOM outline."
+  },
+  {
+   "path": "runtime/gates/mobile/rendered.html",
+   "bytes": 18807,
+   "purpose": "Rendered DOM after scripts."
+  },
+  {
+   "path": "runtime/gates/mobile/report.json",
+   "bytes": 8947,
+   "purpose": "Runtime report for one page and viewport."
+  },
+  {
+   "path": "runtime/gates/mobile/styles.json",
+   "bytes": 238485,
+   "purpose": "Computed style sample."
+  },
+  {
+   "path": "runtime/gates/mobile/tech.json",
+   "bytes": 724,
+   "purpose": "Workers, wasm, WebGPU, audio, canvas use on this page."
+  },
+  {
+   "path": "runtime/home/desktop/*.png",
+   "bytes": 0,
+   "purpose": "5 screenshots"
+  },
+  {
+   "path": "runtime/home/desktop/dom_outline.txt",
+   "bytes": 10244,
+   "purpose": "DOM outline."
+  },
+  {
+   "path": "runtime/home/desktop/rendered.html",
+   "bytes": 28583,
+   "purpose": "Rendered DOM after scripts."
+  },
+  {
+   "path": "runtime/home/desktop/report.json",
+   "bytes": 112113,
+   "purpose": "Runtime report for one page and viewport."
+  },
+  {
+   "path": "runtime/home/desktop/styles.json",
+   "bytes": 268438,
+   "purpose": "Computed style sample."
+  },
+  {
+   "path": "runtime/home/desktop/tech.json",
+   "bytes": 724,
+   "purpose": "Workers, wasm, WebGPU, audio, canvas use on this page."
+  },
+  {
+   "path": "runtime/home/mobile/*.png",
+   "bytes": 0,
+   "purpose": "5 screenshots"
+  },
+  {
+   "path": "runtime/home/mobile/dom_outline.txt",
+   "bytes": 9745,
+   "purpose": "DOM outline."
+  },
+  {
+   "path": "runtime/home/mobile/rendered.html",
+   "bytes": 22851,
+   "purpose": "Rendered DOM after scripts."
+  },
+  {
+   "path": "runtime/home/mobile/report.json",
+   "bytes": 12699,
+   "purpose": "Runtime report for one page and viewport."
+  },
+  {
+   "path": "runtime/home/mobile/styles.json",
+   "bytes": 287474,
+   "purpose": "Computed style sample."
+  },
+  {
+   "path": "runtime/home/mobile/tech.json",
+   "bytes": 724,
+   "purpose": "Workers, wasm, WebGPU, audio, canvas use on this page."
+  },
+  {
+   "path": "runtime/pricing/desktop/*.png",
+   "bytes": 0,
+   "purpose": "5 screenshots"
+  },
+  {
+   "path": "runtime/pricing/desktop/dom_outline.txt",
+   "bytes": 14697,
+   "purpose": "DOM outline."
+  },
+  {
+   "path": "runtime/pricing/desktop/rendered.html",
+   "bytes": 28938,
+   "purpose": "Rendered DOM after scripts."
+  },
+  {
+   "path": "runtime/pricing/desktop/report.json",
+   "bytes": 6467,
+   "purpose": "Runtime report for one page and viewport."
+  },
+  {
+   "path": "runtime/pricing/desktop/styles.json",
+   "bytes": 691469,
+   "purpose": "Computed style sample."
+  },
+  {
+   "path": "runtime/pricing/desktop/tech.json",
+   "bytes": 724,
+   "purpose": "Workers, wasm, WebGPU, audio, canvas use on this page."
+  },
+  {
+   "path": "runtime/pricing/mobile/*.png",
+   "bytes": 0,
+   "purpose": "5 screenshots"
+  },
+  {
+   "path": "runtime/pricing/mobile/dom_outline.txt",
+   "bytes": 15773,
+   "purpose": "DOM outline."
+  },
+  {
+   "path": "runtime/pricing/mobile/rendered.html",
+   "bytes": 26113,
+   "purpose": "Rendered DOM after scripts."
+  },
+  {
+   "path": "runtime/pricing/mobile/report.json",
+   "bytes": 6281,
+   "purpose": "Runtime report for one page and viewport."
+  },
+  {
+   "path": "runtime/pricing/mobile/styles.json",
+   "bytes": 690728,
+   "purpose": "Computed style sample."
+  },
+  {
+   "path": "runtime/pricing/mobile/tech.json",
+   "bytes": 724,
+   "purpose": "Workers, wasm, WebGPU, audio, canvas use on this page."
+  },
+  {
+   "path": "runtime/security/desktop/*.png",
+   "bytes": 0,
+   "purpose": "5 screenshots"
+  },
+  {
+   "path": "runtime/security/desktop/dom_outline.txt",
+   "bytes": 5464,
+   "purpose": "DOM outline."
+  },
+  {
+   "path": "runtime/security/desktop/rendered.html",
+   "bytes": 15880,
+   "purpose": "Rendered DOM after scripts."
+  },
+  {
+   "path": "runtime/security/desktop/report.json",
+   "bytes": 7182,
+   "purpose": "Runtime report for one page and viewport."
+  },
+  {
+   "path": "runtime/security/desktop/styles.json",
+   "bytes": 140503,
+   "purpose": "Computed style sample."
+  },
+  {
+   "path": "runtime/security/desktop/tech.json",
+   "bytes": 724,
+   "purpose": "Workers, wasm, WebGPU, audio, canvas use on this page."
+  },
+  {
+   "path": "runtime/security/mobile/*.png",
+   "bytes": 0,
+   "purpose": "5 screenshots"
+  },
+  {
+   "path": "runtime/security/mobile/dom_outline.txt",
+   "bytes": 5138,
+   "purpose": "DOM outline."
+  },
+  {
+   "path": "runtime/security/mobile/rendered.html",
+   "bytes": 13347,
+   "purpose": "Rendered DOM after scripts."
+  },
+  {
+   "path": "runtime/security/mobile/report.json",
+   "bytes": 6939,
+   "purpose": "Runtime report for one page and viewport."
+  },
+  {
+   "path": "runtime/security/mobile/styles.json",
+   "bytes": 133691,
+   "purpose": "Computed style sample."
+  },
+  {
+   "path": "runtime/security/mobile/tech.json",
+   "bytes": 724,
+   "purpose": "Workers, wasm, WebGPU, audio, canvas use on this page."
+  },
+  {
+   "path": "scripts/build.mjs",
+   "bytes": 6764,
+   "purpose": "Builds dist/: the snapshot as a static site with local paths."
+  },
+  {
+   "path": "scripts/preview.mjs",
+   "bytes": 2101,
+   "purpose": "Serves dist/ locally."
+  },
+  {
+   "path": "serve-local.mjs",
+   "bytes": 3271,
+   "purpose": "Fallback local preview of the raw snapshot (127.0.0.1 only)."
+  },
+  {
+   "path": "source/manifest.json",
+   "bytes": 59584,
+   "purpose": "URL -> file map of everything collected."
+  },
+  {
+   "path": "source/maps.json",
+   "bytes": 2,
+   "purpose": "Source maps found."
+  },
+  {
+   "path": "source/pages/fencing.html",
+   "bytes": 14472,
+   "purpose": "Page HTML as served."
+  },
+  {
+   "path": "source/pages/gates.html",
+   "bytes": 18087,
+   "purpose": "Page HTML as served."
+  },
+  {
+   "path": "source/pages/home.html",
+   "bytes": 19372,
+   "purpose": "Page HTML as served."
+  },
+  {
+   "path": "source/pages/pricing.html",
+   "bytes": 24817,
+   "purpose": "Page HTML as served."
+  },
+  {
+   "path": "source/pages/security.html",
+   "bytes": 12670,
+   "purpose": "Page HTML as served."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/*.png",
+   "bytes": 0,
+   "purpose": "3 screenshots"
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/css/main__qpx1x4i.css",
+   "bytes": 77076,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/fonts/averta/AvertaCY-Semibold.ttf",
+   "bytes": 304548,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/fonts/averta/AvertaCY-Semibold.woff",
+   "bytes": 35604,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/fonts/averta/AvertaCY-Semibold.woff2",
+   "bytes": 34696,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/advantages/advantages_mobile.jpg",
+   "bytes": 46506,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/catalog/1-mobile.jpg",
+   "bytes": 171846,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/catalog/1.jpg",
+   "bytes": 203415,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/catalog/2-mobile.jpg",
+   "bytes": 97402,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/catalog/2.jpg",
+   "bytes": 97402,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/catalog/3-mobile.jpg",
+   "bytes": 18628,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/catalog/3.jpg",
+   "bytes": 13284,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/catalog/4-mobile.jpg",
+   "bytes": 157837,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/catalog/4.jpg",
+   "bytes": 237970,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/colors/*.png",
+   "bytes": 0,
+   "purpose": "3 screenshots"
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/colors/color_black_mobile.jpg",
+   "bytes": 40403,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/colors/color_blue_mobile.jpg",
+   "bytes": 51970,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/colors/color_gold_mobile.jpg",
+   "bytes": 42068,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/colors/color_green_mobile.jpg",
+   "bytes": 48078,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/colors/colors_65.jpg",
+   "bytes": 134916,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/delivery/address.svg",
+   "bytes": 5449,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/delivery/auto.svg",
+   "bytes": 7384,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/delivery/railway.svg",
+   "bytes": 7364,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/fence/*.png",
+   "bytes": 0,
+   "purpose": "1 screenshots"
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_1.jpg",
+   "bytes": 123527,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_10.jpg",
+   "bytes": 119698,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_100.jpg",
+   "bytes": 160434,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_11.jpg",
+   "bytes": 119124,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_12.jpg",
+   "bytes": 118941,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_13.jpg",
+   "bytes": 118221,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_14.jpg",
+   "bytes": 118205,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_15.jpg",
+   "bytes": 117492,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_16.jpg",
+   "bytes": 117070,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_17.jpg",
+   "bytes": 116631,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_18.jpg",
+   "bytes": 116466,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_19.jpg",
+   "bytes": 116092,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_2.jpg",
+   "bytes": 123290,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_20.jpg",
+   "bytes": 115031,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_21.jpg",
+   "bytes": 114696,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_22.jpg",
+   "bytes": 113844,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_23.jpg",
+   "bytes": 113333,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_24.jpg",
+   "bytes": 112439,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_25.jpg",
+   "bytes": 112464,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_26.jpg",
+   "bytes": 112078,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_27.jpg",
+   "bytes": 112006,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_28.jpg",
+   "bytes": 111987,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_29.jpg",
+   "bytes": 111987,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_3.jpg",
+   "bytes": 122852,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_30.jpg",
+   "bytes": 111618,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_31.jpg",
+   "bytes": 111670,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_32.jpg",
+   "bytes": 111664,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_33.jpg",
+   "bytes": 112007,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_34.jpg",
+   "bytes": 112743,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_35.jpg",
+   "bytes": 113713,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_36.jpg",
+   "bytes": 114279,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_37.jpg",
+   "bytes": 114346,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_38.jpg",
+   "bytes": 113081,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_39.jpg",
+   "bytes": 113219,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_4.jpg",
+   "bytes": 122559,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_40.jpg",
+   "bytes": 115653,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_41.jpg",
+   "bytes": 115393,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_42.jpg",
+   "bytes": 115661,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_43.jpg",
+   "bytes": 115885,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_44.jpg",
+   "bytes": 116109,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_45.jpg",
+   "bytes": 116591,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_46.jpg",
+   "bytes": 116987,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_47.jpg",
+   "bytes": 117620,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_48.jpg",
+   "bytes": 118720,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_49.jpg",
+   "bytes": 119477,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_5.jpg",
+   "bytes": 122250,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_50.jpg",
+   "bytes": 120255,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_51.jpg",
+   "bytes": 121515,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_52.jpg",
+   "bytes": 122620,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_53.jpg",
+   "bytes": 124088,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_54.jpg",
+   "bytes": 125459,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_55.jpg",
+   "bytes": 127358,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_56.jpg",
+   "bytes": 127884,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_57.jpg",
+   "bytes": 129734,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_58.jpg",
+   "bytes": 131220,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_59.jpg",
+   "bytes": 129228,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_6.jpg",
+   "bytes": 121540,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_60.jpg",
+   "bytes": 130373,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_61.jpg",
+   "bytes": 130866,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_62.jpg",
+   "bytes": 132365,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_63.jpg",
+   "bytes": 133072,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_64.jpg",
+   "bytes": 134198,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_65.jpg",
+   "bytes": 135174,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_66.jpg",
+   "bytes": 135881,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_67.jpg",
+   "bytes": 136660,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_68.jpg",
+   "bytes": 138903,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_69.jpg",
+   "bytes": 139844,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_7.jpg",
+   "bytes": 120980,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_70.jpg",
+   "bytes": 138445,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_71.jpg",
+   "bytes": 139936,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_72.jpg",
+   "bytes": 139186,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_73.jpg",
+   "bytes": 139431,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_74.jpg",
+   "bytes": 142247,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_75.jpg",
+   "bytes": 142517,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_76.jpg",
+   "bytes": 143068,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_77.jpg",
+   "bytes": 143592,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_78.jpg",
+   "bytes": 144935,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_79.jpg",
+   "bytes": 146481,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_8.jpg",
+   "bytes": 120522,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_80.jpg",
+   "bytes": 149420,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_81.jpg",
+   "bytes": 151218,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_82.jpg",
+   "bytes": 152856,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_83.jpg",
+   "bytes": 154905,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_84.jpg",
+   "bytes": 158715,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_85.jpg",
+   "bytes": 160246,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_86.jpg",
+   "bytes": 159046,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_87.jpg",
+   "bytes": 159070,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_88.jpg",
+   "bytes": 159712,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_89.jpg",
+   "bytes": 159105,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_9.jpg",
+   "bytes": 120459,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_90.jpg",
+   "bytes": 159906,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_91.jpg",
+   "bytes": 159675,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_92.jpg",
+   "bytes": 159943,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_93.jpg",
+   "bytes": 160151,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_94.jpg",
+   "bytes": 159978,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_95.jpg",
+   "bytes": 160288,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_96.jpg",
+   "bytes": 160556,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_97.jpg",
+   "bytes": 160372,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_98.jpg",
+   "bytes": 161030,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_99.jpg",
+   "bytes": 160423,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/hero/hero_mobile.jpg",
+   "bytes": 65217,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/info-coating.svg",
+   "bytes": 370,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/info-electric.svg",
+   "bytes": 1161,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/info-fill.svg",
+   "bytes": 810,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/info-height.svg",
+   "bytes": 676,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/info-size.svg",
+   "bytes": 494,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/info-width.svg",
+   "bytes": 642,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/why-auto.svg",
+   "bytes": 497,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/why-diamond.svg",
+   "bytes": 1150,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/why-metal.svg",
+   "bytes": 821,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/why-percent.svg",
+   "bytes": 530,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/why-sertificate.svg",
+   "bytes": 1250,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/icons/why-various.svg",
+   "bytes": 550,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/fencing/1-mobile.jpg",
+   "bytes": 118481,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/fencing/1.jpg",
+   "bytes": 328936,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/fencing/2.jpg",
+   "bytes": 14094,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/fencing/2@2x.jpg",
+   "bytes": 26630,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/fencing/3.jpg",
+   "bytes": 96790,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/fencing/3@2x.jpg",
+   "bytes": 191012,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/fencing/4.jpg",
+   "bytes": 123025,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/fencing/4@2x.jpg",
+   "bytes": 185907,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/gates/*.png",
+   "bytes": 0,
+   "purpose": "1 screenshots"
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/gates/1.jpg",
+   "bytes": 307651,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/gates/2__q1jn.jpg",
+   "bytes": 214579,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/gates/2@1.5x__q1jn.jpg",
+   "bytes": 414066,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/gates/3__q1jn.jpg",
+   "bytes": 206856,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/gates/3@1.5x__q1jn.jpg",
+   "bytes": 402406,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/gates/4.jpg",
+   "bytes": 197236,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/gates/4@2x.jpg",
+   "bytes": 359233,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/*.png",
+   "bytes": 0,
+   "purpose": "6 screenshots"
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/1.jpg",
+   "bytes": 73747,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/1@mob.jpg",
+   "bytes": 54936,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/2.jpg",
+   "bytes": 79676,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/2@1.5x.jpg",
+   "bytes": 171055,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/3.jpg",
+   "bytes": 339536,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/3@1.5x.jpg",
+   "bytes": 544561,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/4.jpg",
+   "bytes": 214579,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/4@1.5x.jpg",
+   "bytes": 414066,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/5.jpg",
+   "bytes": 206856,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/pricing/5@1.5x.jpg",
+   "bytes": 402406,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/security/1-mobile.jpg",
+   "bytes": 129759,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/security/1.jpg",
+   "bytes": 237970,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/security/2.jpg",
+   "bytes": 173768,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/security/2@2x.jpg",
+   "bytes": 310835,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/security/3.jpg",
+   "bytes": 124423,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/security/3@2x.jpg",
+   "bytes": 291429,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/security/4.jpg",
+   "bytes": 107056,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/inner/security/4@2x.jpg",
+   "bytes": 173941,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/sprites/svgsprites.svg",
+   "bytes": 16311,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/1.jpg",
+   "bytes": 40567,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/1@2x.jpg",
+   "bytes": 107204,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/10.jpg",
+   "bytes": 73118,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/10@2x.jpg",
+   "bytes": 191314,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/11.jpg",
+   "bytes": 40985,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/11@2x.jpg",
+   "bytes": 113425,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/12.jpg",
+   "bytes": 24707,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/12@2x.jpg",
+   "bytes": 92972,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/13.jpg",
+   "bytes": 29594,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/13@2x.jpg",
+   "bytes": 89642,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/14.jpg",
+   "bytes": 47364,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/14@2x.jpg",
+   "bytes": 147810,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/2.jpg",
+   "bytes": 76992,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/2@2x.jpg",
+   "bytes": 225582,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/3.jpg",
+   "bytes": 36710,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/3@2x.jpg",
+   "bytes": 90240,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/4.jpg",
+   "bytes": 153782,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/4@2x.jpg",
+   "bytes": 248451,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/5.jpg",
+   "bytes": 110037,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/5@2x.jpg",
+   "bytes": 149005,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/7.jpg",
+   "bytes": 48020,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/7@2x.jpg",
+   "bytes": 167765,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/8.jpg",
+   "bytes": 69967,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/8@2x.jpg",
+   "bytes": 137844,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/9.jpg",
+   "bytes": 53780,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/img/use/9@2x.jpg",
+   "bytes": 173974,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/js/bundle__qpx1x4i.js",
+   "bytes": 342472,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/video/production/1.jpg",
+   "bytes": 96214,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/assets/video/production/1.mp4",
+   "bytes": 1521192,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/fencing/index.html",
+   "bytes": 14472,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/gates/index.html",
+   "bytes": 18087,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/index.html",
+   "bytes": 19372,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/pricing/index.html",
+   "bytes": 24817,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/safari-pinned-tab.svg",
+   "bytes": 1260,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "source/shipped/ferrumpipe.ru/security/index.html",
+   "bytes": 12670,
+   "purpose": "Shipped file, byte for byte (raw)."
+  },
+  {
+   "path": "tokens/tokens.css",
+   "bytes": 2877,
+   "purpose": "Design tokens as CSS variables."
+  },
+  {
+   "path": "tokens/tokens.flat.json",
+   "bytes": 4971,
+   "purpose": "Design tokens, flat."
+  },
+  {
+   "path": "tokens/tokens.json",
+   "bytes": 5218,
+   "purpose": "Design tokens, dot notation, per breakpoint."
+  },
+  {
+   "path": "vercel.json",
+   "bytes": 314,
+   "purpose": "Vercel import settings (build npm run build, output dist)."
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+// bytes 162205-162336 of https://ferrumpipe.ru/assets/js/bundle.js?v=1.2.1
+(t,e,n){t.exports=!n(8210)&&!n(6381)(function(){return 7!=Object.defineProperty(n(7889)("div"),"a",{get:function(){return 7}}).a})}

@@ -1,0 +1,2 @@
+// bytes 169623-169913 of https://ferrumpipe.ru/assets/js/bundle.js?v=1.2.1
+(t,e,n){var i=n(2728),r=n(4709);t.exports=function(t){return function(e,n){var o,s,a=String(r(e)),l=i(n),c=a.length;return l<0||l>=c?t?"":void 0:(o=a.charCodeAt(l))<55296||o>56319||l+1===c||(s=a.charCodeAt(l+1))<56320||s>57343?t?a.charAt(l):o:t?a.slice(l,l+2):s-56320+(o-55296<<10)+65536}}}

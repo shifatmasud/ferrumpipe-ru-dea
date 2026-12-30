@@ -1,0 +1,2 @@
+// bytes 168550-168934 of https://ferrumpipe.ru/assets/js/bundle.js?v=1.2.1
+(t,e,n){var i=n(4620),r=n(9617);t.exports={h:Object.setPrototypeOf||("__proto__"in{}?function(t,e,o){try{(o=n(3985)(Function.call,n(9156).f(Object.prototype,"__proto__").set,2))(t,[]),e=!(t instanceof Array)}catch(t){e=!0}return function(t,n){return function(t,e){if(r(t),!i(e)&&null!==e)throw TypeError(e+": can't set as prototype!")}(t,n),e?t.__proto__=n:o(t,n),t}}({},!1):void 0)}}

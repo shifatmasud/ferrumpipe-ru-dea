@@ -1,0 +1,2 @@
+// bytes 166544-166769 of https://ferrumpipe.ru/assets/js/bundle.js?v=1.2.1
+(t,e,n){var i=n(5206),r=n(4013),o=n(6894),s=n(8983),a=n(5720),l=n(5483),c=Object.getOwnPropertyDescriptor;e.f=n(8210)?c:function(t,e){if(t=o(t),e=s(e,!0),l)try{return c(t,e)}catch(t){}if(a(t,e))return r(!i.f.call(t,e),t[e])}}

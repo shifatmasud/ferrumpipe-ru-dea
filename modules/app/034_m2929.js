@@ -1,0 +1,2 @@
+// bytes 161752-161928 of https://ferrumpipe.ru/assets/js/bundle.js?v=1.2.1
+(t){var e=t.exports="undefined"!=typeof window&&window.Math==Math?window:"undefined"!=typeof self&&self.Math==Math?self:Function("return this")();"number"==typeof __g&&(__g=e)}

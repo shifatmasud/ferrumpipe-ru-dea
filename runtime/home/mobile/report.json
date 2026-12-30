@@ -1,0 +1,684 @@
+{
+ "url": "https://ferrumpipe.ru/",
+ "viewport": "mobile",
+ "vp": {
+  "width": 390,
+  "height": 844,
+  "isMobile": true,
+  "hasTouch": true,
+  "deviceScaleFactor": 2
+ },
+ "elapsed": 22407,
+ "gotoErr": "",
+ "pageHeight": 8096,
+ "afterLoad": {
+  "frames": 154,
+  "draws": 0,
+  "programs": 0
+ },
+ "dom": {
+  "title": "Ferrumpipe — Производство металлических заборов и ограждений",
+  "lang": "",
+  "htmlClass": "mobile chrome",
+  "canvas": [
+   {
+    "id": "",
+    "w": 300,
+    "h": 150,
+    "cssW": 0,
+    "cssH": 0
+   },
+   {
+    "id": "",
+    "w": 300,
+    "h": 150,
+    "cssW": 0,
+    "cssH": 0
+   },
+   {
+    "id": "",
+    "w": 300,
+    "h": 150,
+    "cssW": 0,
+    "cssH": 0
+   },
+   {
+    "id": "",
+    "w": 300,
+    "h": 150,
+    "cssW": 0,
+    "cssH": 0
+   },
+   {
+    "id": "",
+    "w": 300,
+    "h": 150,
+    "cssW": 0,
+    "cssH": 0
+   }
+  ],
+  "videos": 1,
+  "images": 26,
+  "iframes": [],
+  "scrollY": 7297,
+  "elements": 384,
+  "globals": [
+   "gsapVersions"
+  ],
+  "root": {
+   "nextData": false,
+   "nuxt": false,
+   "astroIsland": 0,
+   "reactRoot": false,
+   "framer": false,
+   "webflow": false,
+   "wix": false,
+   "svelte": false,
+   "vue": false
+  },
+  "generator": "",
+  "links": [
+   "https://ferrumpipe.ru/",
+   "https://ferrumpipe.ru/pricing/",
+   "https://ferrumpipe.ru/fencing/",
+   "https://ferrumpipe.ru/gates/",
+   "https://ferrumpipe.ru/security/",
+   "https://ferrumpipe.ru/fastenings/",
+   "https://ferrumpipe.ru/",
+   "https://ferrumpipe.ru/pricing/",
+   "https://ferrumpipe.ru/fencing/",
+   "https://ferrumpipe.ru/gates/",
+   "https://ferrumpipe.ru/fastenings/",
+   "https://ferrumpipe.ru/security/"
+  ]
+ },
+ "gl": {
+  "contexts": [],
+  "programs": 0,
+  "shaderCount": 0,
+  "draws": 0,
+  "frames": 414,
+  "dpfTail": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "textures": 0,
+  "fbos": 0,
+  "ext": [],
+  "canvas2d": 0
+ },
+ "perf": {
+  "nav": {
+   "dcl": 179,
+   "load": 1211,
+   "transfer": 0
+  },
+  "res": [
+   {
+    "n": "https://ferrumpipe.ru/assets/css/main.css?v=1.2.1",
+    "it": "link",
+    "sz": 0,
+    "dec": 77076,
+    "st": 13,
+    "dur": 13
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/hero/hero_mobile.jpg",
+    "it": "img",
+    "sz": 0,
+    "dec": 65217,
+    "st": 13,
+    "dur": 12
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/catalog/1-mobile.jpg",
+    "it": "img",
+    "sz": 172146,
+    "dec": 171846,
+    "st": 13,
+    "dur": 1060
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/catalog/3-mobile.jpg",
+    "it": "img",
+    "sz": 18928,
+    "dec": 18628,
+    "st": 13,
+    "dur": 655
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/catalog/2-mobile.jpg",
+    "it": "img",
+    "sz": 97702,
+    "dec": 97402,
+    "st": 13,
+    "dur": 975
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/catalog/4-mobile.jpg",
+    "it": "img",
+    "sz": 158137,
+    "dec": 157837,
+    "st": 13,
+    "dur": 1047
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/use/1@2x.jpg",
+    "it": "img",
+    "sz": 107504,
+    "dec": 107204,
+    "st": 14,
+    "dur": 992
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/use/3@2x.jpg",
+    "it": "img",
+    "sz": 90540,
+    "dec": 90240,
+    "st": 14,
+    "dur": 961
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/use/2@2x.jpg",
+    "it": "img",
+    "sz": 225882,
+    "dec": 225582,
+    "st": 14,
+    "dur": 1094
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/use/4@2x.jpg",
+    "it": "img",
+    "sz": 248751,
+    "dec": 248451,
+    "st": 14,
+    "dur": 1099
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/use/9@2x.jpg",
+    "it": "img",
+    "sz": 174274,
+    "dec": 173974,
+    "st": 14,
+    "dur": 1091
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/use/8@2x.jpg",
+    "it": "img",
+    "sz": 138144,
+    "dec": 137844,
+    "st": 14,
+    "dur": 1141
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/use/5@2x.jpg",
+    "it": "img",
+    "sz": 149305,
+    "dec": 149005,
+    "st": 14,
+    "dur": 1165
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/use/7@2x.jpg",
+    "it": "img",
+    "sz": 168065,
+    "dec": 167765,
+    "st": 14,
+    "dur": 1181
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/js/bundle.js?v=1.2.1",
+    "it": "script",
+    "sz": 0,
+    "dec": 342472,
+    "st": 14,
+    "dur": 15
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/video/production/1.jpg",
+    "it": "video",
+    "sz": 0,
+    "dec": 96214,
+    "st": 14,
+    "dur": 1054
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/sprites/svgsprites.svg#logo",
+    "it": "use",
+    "sz": 0,
+    "dec": 16311,
+    "st": 21,
+    "dur": 1053
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/video/production/1.mp4",
+    "it": "video",
+    "sz": 0,
+    "dec": 0,
+    "st": 40,
+    "dur": 1057
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/fonts/averta/AvertaCY-Semibold.woff2",
+    "it": "css",
+    "sz": 0,
+    "dec": 34696,
+    "st": 50,
+    "dur": 2
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/advantages/advantages_mobile.jpg",
+    "it": "img",
+    "sz": 46806,
+    "dec": 46506,
+    "st": 74,
+    "dur": 1170
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/colors/color_green_mobile.jpg",
+    "it": "img",
+    "sz": 48378,
+    "dec": 48078,
+    "st": 75,
+    "dur": 1187
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/colors/color_black_mobile.jpg",
+    "it": "img",
+    "sz": 40703,
+    "dec": 40403,
+    "st": 75,
+    "dur": 1189
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/colors/color_blue_mobile.jpg",
+    "it": "img",
+    "sz": 52270,
+    "dec": 51970,
+    "st": 75,
+    "dur": 1193
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/colors/color_gold_mobile.jpg",
+    "it": "img",
+    "sz": 42368,
+    "dec": 42068,
+    "st": 207,
+    "dur": 1066
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/fence/fence_mobile.png",
+    "it": "img",
+    "sz": 160037,
+    "dec": 159737,
+    "st": 3322,
+    "dur": 173
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/delivery/auto.svg",
+    "it": "img",
+    "sz": 7684,
+    "dec": 7384,
+    "st": 3322,
+    "dur": 167
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/delivery/railway.svg",
+    "it": "img",
+    "sz": 7664,
+    "dec": 7364,
+    "st": 3322,
+    "dur": 167
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/img/delivery/address.svg",
+    "it": "img",
+    "sz": 5749,
+    "dec": 5449,
+    "st": 3322,
+    "dur": 167
+   },
+   {
+    "n": "https://ferrumpipe.ru/assets/video/production/1.mp4",
+    "it": "video",
+    "sz": 1423188,
+    "dec": 1422888,
+    "st": 16741,
+    "dur": 278
+   }
+  ]
+ },
+ "responses": [
+  {
+   "t": 18,
+   "status": 200,
+   "type": "document",
+   "method": "GET",
+   "len": 19372,
+   "ct": "text/html; charset=utf-8",
+   "url": "https://ferrumpipe.ru/"
+  },
+  {
+   "t": 50,
+   "status": 200,
+   "type": "stylesheet",
+   "method": "GET",
+   "len": 77076,
+   "ct": "text/css; charset=utf-8",
+   "url": "https://ferrumpipe.ru/assets/css/main.css?v=1.2.1"
+  },
+  {
+   "t": 54,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 65217,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/hero/hero_mobile.jpg"
+  },
+  {
+   "t": 92,
+   "status": 200,
+   "type": "font",
+   "method": "GET",
+   "len": 34696,
+   "ct": "font/woff2",
+   "url": "https://ferrumpipe.ru/assets/fonts/averta/AvertaCY-Semibold.woff2"
+  },
+  {
+   "t": 106,
+   "status": 200,
+   "type": "script",
+   "method": "GET",
+   "len": 342472,
+   "ct": "text/javascript; charset=utf-8",
+   "url": "https://ferrumpipe.ru/assets/js/bundle.js?v=1.2.1"
+  },
+  {
+   "t": 346,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 171846,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/catalog/1-mobile.jpg"
+  },
+  {
+   "t": 347,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 157837,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/catalog/4-mobile.jpg"
+  },
+  {
+   "t": 355,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 97402,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/catalog/2-mobile.jpg"
+  },
+  {
+   "t": 356,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 90240,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/use/3@2x.jpg"
+  },
+  {
+   "t": 356,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 248451,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/use/4@2x.jpg"
+  },
+  {
+   "t": 357,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 107204,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/use/1@2x.jpg"
+  },
+  {
+   "t": 357,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 18628,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/catalog/3-mobile.jpg"
+  },
+  {
+   "t": 358,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 225582,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/use/2@2x.jpg"
+  },
+  {
+   "t": 840,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 173974,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/use/9@2x.jpg"
+  },
+  {
+   "t": 1097,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 96214,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/video/production/1.jpg"
+  },
+  {
+   "t": 1098,
+   "status": 200,
+   "type": "other",
+   "method": "GET",
+   "len": 16311,
+   "ct": "image/svg+xml",
+   "url": "https://ferrumpipe.ru/assets/img/sprites/svgsprites.svg"
+  },
+  {
+   "t": 1099,
+   "status": 206,
+   "type": "media",
+   "method": "GET",
+   "len": 1521192,
+   "ct": "video/mp4",
+   "url": "https://ferrumpipe.ru/assets/video/production/1.mp4"
+  },
+  {
+   "t": 1202,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 137844,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/use/8@2x.jpg"
+  },
+  {
+   "t": 1206,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 149005,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/use/5@2x.jpg"
+  },
+  {
+   "t": 1207,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 167765,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/use/7@2x.jpg"
+  },
+  {
+   "t": 1354,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 46506,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/advantages/advantages_mobile.jpg"
+  },
+  {
+   "t": 1357,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 48078,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/colors/color_green_mobile.jpg"
+  },
+  {
+   "t": 1359,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 40403,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/colors/color_black_mobile.jpg"
+  },
+  {
+   "t": 1362,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 51970,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/colors/color_blue_mobile.jpg"
+  },
+  {
+   "t": 1367,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 42068,
+   "ct": "image/jpeg",
+   "url": "https://ferrumpipe.ru/assets/img/colors/color_gold_mobile.jpg"
+  },
+  {
+   "t": 3497,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 159737,
+   "ct": "image/png",
+   "url": "https://ferrumpipe.ru/assets/img/fence/fence_mobile.png"
+  },
+  {
+   "t": 3498,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 7384,
+   "ct": "image/svg+xml",
+   "url": "https://ferrumpipe.ru/assets/img/delivery/auto.svg"
+  },
+  {
+   "t": 3498,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 7364,
+   "ct": "image/svg+xml",
+   "url": "https://ferrumpipe.ru/assets/img/delivery/railway.svg"
+  },
+  {
+   "t": 3500,
+   "status": 200,
+   "type": "image",
+   "method": "GET",
+   "len": 5449,
+   "ct": "image/svg+xml",
+   "url": "https://ferrumpipe.ru/assets/img/delivery/address.svg"
+  },
+  {
+   "t": 16920,
+   "status": 206,
+   "type": "media",
+   "method": "GET",
+   "len": 1422888,
+   "ct": "video/mp4",
+   "url": "https://ferrumpipe.ru/assets/video/production/1.mp4"
+  }
+ ],
+ "console": [
+  "info: WebGPU is experimental on this platform. See https://github.com/gpuweb/gpuweb/wiki/Implementation-Status#implementation-status"
+ ]
+}

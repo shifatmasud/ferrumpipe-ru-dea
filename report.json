@@ -1,0 +1,185 @@
+{
+ "schema": "dea.report/v1",
+ "site": "https://ferrumpipe.ru/",
+ "source": "live",
+ "status": "done",
+ "stages": [
+  {
+   "stage": "collect",
+   "status": "done",
+   "stats": {
+    "pages": 5,
+    "files": 206,
+    "blocked": 0,
+    "pending": 0
+   }
+  },
+  {
+   "stage": "assets",
+   "status": "done",
+   "stats": {
+    "candidates": 12,
+    "saved": 11,
+    "notFound": 1,
+    "tooBig": 0
+   }
+  },
+  {
+   "stage": "sourcemaps",
+   "status": "skipped",
+   "reason": "no public source maps",
+   "stats": {}
+  },
+  {
+   "stage": "detect",
+   "status": "done",
+   "stats": {
+    "signals": [
+     {
+      "kind": "library",
+      "name": "GSAP",
+      "why": "GreenSock markers"
+     }
+    ],
+    "bundler": "iife (esbuild/rollup/other)",
+    "shape": "single hoisted bundle",
+    "jsFiles": 1,
+    "firstPartyJs": 1,
+    "webgl": false,
+    "webgpu": false,
+    "wasm": false,
+    "generator": ""
+   }
+  },
+  {
+   "stage": "split",
+   "status": "done",
+   "stats": {
+    "modules": 100,
+    "shaders": 0,
+    "runtimeShaders": 0,
+    "wgslStatic": 0,
+    "classes": 1
+   }
+  },
+  {
+   "stage": "tokens",
+   "status": "done",
+   "stats": {
+    "tokens": 77,
+    "siteVars": 0,
+    "breakpoints": [
+     "desktop",
+     "mobile"
+    ]
+   }
+  },
+  {
+   "stage": "webgpu",
+   "status": "skipped",
+   "reason": "no WebGPU use found",
+   "stats": {}
+  },
+  {
+   "stage": "wasm",
+   "status": "skipped",
+   "reason": "no WebAssembly found",
+   "stats": {}
+  },
+  {
+   "stage": "workers",
+   "status": "skipped",
+   "reason": "no workers, service workers or worklets",
+   "stats": {}
+  },
+  {
+   "stage": "audio",
+   "status": "skipped",
+   "reason": "no Web Audio contexts created",
+   "stats": {}
+  },
+  {
+   "stage": "canvas",
+   "status": "skipped",
+   "reason": "no Canvas 2D drawing or OffscreenCanvas",
+   "stats": {}
+  },
+  {
+   "stage": "dom",
+   "status": "skipped",
+   "reason": "no web components, shadow DOM or iframes",
+   "stats": {}
+  },
+  {
+   "stage": "site",
+   "status": "done",
+   "reason": "dist/: 5 page(s), 222 files, 28.0 MB, 0 files rewritten to local paths, 0 third-party host(s) mirrored under /_ext.",
+   "stats": {
+    "build": "npm run build",
+    "output": "dist"
+   }
+  },
+  {
+   "stage": "report",
+   "status": "done",
+   "stats": {
+    "counts": {
+     "pages": 5,
+     "shippedFiles": 217,
+     "shippedBytes": 27909170,
+     "modules": 100,
+     "appModules": 99,
+     "vendorModules": 1,
+     "classes": 1,
+     "glslStatic": 0,
+     "wgslStatic": 0,
+     "runtimeGlsl": 0,
+     "runtimeWgsl": 0,
+     "tokens": 77,
+     "originalFromMaps": 0
+    }
+   }
+  },
+  {
+   "stage": "publish",
+   "status": "done",
+   "stats": {
+    "repo": "https://github.com/shifatmasud/ferrumpipe-ru-dea",
+    "visibility": "private"
+   }
+  }
+ ],
+ "stack": {
+  "signals": [
+   {
+    "kind": "library",
+    "name": "GSAP",
+    "why": "GreenSock markers"
+   }
+  ],
+  "bundler": "iife (esbuild/rollup/other)",
+  "shape": "single hoisted bundle",
+  "webgl": false,
+  "webgpu": false,
+  "wasm": false
+ },
+ "counts": {
+  "pages": 5,
+  "shippedFiles": 217,
+  "shippedBytes": 27909170,
+  "modules": 100,
+  "appModules": 99,
+  "vendorModules": 1,
+  "classes": 1,
+  "glslStatic": 0,
+  "wgslStatic": 0,
+  "runtimeGlsl": 0,
+  "runtimeWgsl": 0,
+  "tokens": 77,
+  "originalFromMaps": 0
+ },
+ "blocked": [],
+ "pending": [],
+ "errors": [],
+ "repo": "https://github.com/shifatmasud/ferrumpipe-ru-dea"
+}

@@ -1,0 +1,2 @@
+// bytes 154355-154483 of https://ferrumpipe.ru/assets/js/bundle.js?v=1.2.1
+(t){t.exports=function(t,e,n,i){if(!(t instanceof e)||void 0!==i&&i in t)throw TypeError(n+": incorrect invocation!");return t}}

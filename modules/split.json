@@ -1,0 +1,11 @@
+{
+ "modules": 100,
+ "problems": [],
+ "staticShaders": 0,
+ "glslStatic": 0,
+ "wgslStatic": 0,
+ "runtimeGlsl": 0,
+ "runtimeWgsl": 0,
+ "classes": 1,
+ "appClasses": 1
+}

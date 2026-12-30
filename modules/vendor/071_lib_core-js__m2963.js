@@ -1,0 +1,2 @@
+// bytes 169366-169618 of https://ferrumpipe.ru/assets/js/bundle.js?v=1.2.1
+(t,e,n){var i=n(5937),r=n(2929),o="__core-js_shared__",s=r[o]||(r[o]={});(t.exports=function(t,e){return s[t]||(s[t]=void 0!==e?e:{})})("versions",[]).push({version:i.version,mode:n(7)?"pure":"global",copyright:"© 2020 Denis Pushkarev (zloirock.ru)"})}

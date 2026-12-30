@@ -1,0 +1,2 @@
+// bytes 163101-163293 of https://ferrumpipe.ru/assets/js/bundle.js?v=1.2.1
+(t,e,n){"use strict";var i=n(6598),r=n(4013),o=n(4937),s={};n(8294)(s,n(4443)("iterator"),function(){return this}),t.exports=function(t,e,n){t.prototype=i(s,{next:r(1,n)}),o(t,e+" Iterator")}}
